@@ -49,3 +49,47 @@ P: Cleaning chroot
 ```sh
 user@workstation:~/live-build$ sudo lb build
 ```
+
+```sh
+user@workstation:~/live-build$ git status
+On branch master
+Your branch is up-to-date with 'origin/master'.
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	.build/binary_checksums
+	.build/binary_chroot
+	.build/binary_disk
+	.build/binary_iso
+	.build/binary_linux-image
+	.build/binary_manifest
+	.build/binary_memtest
+	.build/binary_rootfs
+	.build/binary_syslinux
+	.build/bootstrap
+	.build/bootstrap_cache.save
+	.build/chroot_apt
+	.build/chroot_archives
+	.build/chroot_debianchroot
+	.build/chroot_dpkg
+	.build/chroot_hacks
+	.build/chroot_hostname
+	.build/chroot_hosts
+	.build/chroot_install-packages.install
+	.build/chroot_install-packages.live
+	.build/chroot_linux-image
+	.build/chroot_live-packages
+	.build/chroot_resolv
+	.build/chroot_sysv-rc
+	.build/chroot_upstart
+	binary.contents
+	binary.hybrid.iso
+	binary.packages
+	binary/
+	build.log
+	cache/
+	chroot.headers
+	chroot.packages.install
+	chroot.packages.live
+	chroot/
+```
