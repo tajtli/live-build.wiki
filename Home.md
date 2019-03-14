@@ -1,14 +1,24 @@
 Welcome to the live-build wiki!
 
 ```sh
-user@workstation:~/live-build$ lb config
+user@workstation:~/starlingx$ git clone https://github.com/tajtli/live-build.git                                                                                                              
+Cloning into 'live-build'...
+```
+
+```sh
+user@workstation:~/starlingx$ cd live-build/
+user@workstation:~/starlingx/live-build$ 
+```
+
+```sh
+user@workstation:~/starlingx/live-build$ lb config
 [2019-03-13 20:53:56] lb_config 
 P: Considering defaults defined in /etc/live/build.conf
 P: Creating config tree for a ubuntu/amd64 system
 ```
 
 ```sh
-user@workstation:~/live-build$ tree -L 5 .
+user@workstation:~/starlingx/live-build$ tree -L 5 .
 .
 ├── auto
 ├── config
@@ -41,23 +51,23 @@ user@workstation:~/live-build$ tree -L 5 .
 ```
 
 ```sh
-user@workstation:~/live-build$ sudo lb clean
+user@workstation:~/starlingx/live-build$ sudo lb clean
 [2019-03-13 21:02:49] lb_clean 
 P: Cleaning chroot
 ```
 
 ```sh
-user@workstation:~/live-build$ sudo lb build
+user@workstation:~/starlingx/live-build$ sudo lb build
 ```
 
 ```sh
-user@workstation:~/live-build$ qemu-img create disk.img +30G
+user@workstation:~/starlingx/live-build$ qemu-img create disk.img +30G
 Formatting 'disk.img', fmt=raw size=32212254720
 user@workstation:~/live-build$ qemu-system-x86_64 -enable-kvm -machine accel=kvm -hda disk.img -boot d -cdrom binary.hybrid.iso -m 4096
 ```
 
 ```sh
-user@workstation:~/live-build$ git status
+user@workstation:~/starlingx/live-build$ git status
 On branch master
 Your branch is up-to-date with 'origin/master'.
 Untracked files:
