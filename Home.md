@@ -41,7 +41,11 @@ user@workstation:~/live-build$ tree -L 5 .
 ```
 
 ```sh
-user@workstation:~/live-build$ lb clean
+user@workstation:~/live-build$ sudo lb clean
 [2019-03-13 21:02:49] lb_clean 
 P: Cleaning chroot
+```
+
+```sh
+user@workstation:~/live-build$ sudo lb build
 ```
