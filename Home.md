@@ -39,3 +39,9 @@ user@workstation:~/live-build$ tree -L 5 .
 │   └── scripts
 └── README.md
 ```
+
+```sh
+user@workstation:~/live-build$ lb clean
+[2019-03-13 21:02:49] lb_clean 
+P: Cleaning chroot
+```
