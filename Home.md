@@ -147,3 +147,38 @@ Untracked files:
 user@workstation:~/starlingx$ git clone https://github.com/tajtli/live-build.git                                                                                                              
 Cloning into 'live-build'...
 ```
+
+```sh
+ 2366  mv gitignore .gitignore
+ 2367  git add .gitignore 
+ 2368  git status
+ 2369  git commit -s
+ 2370  git status
+ 2371  git diff
+ 2372  clear
+ 2373  ls
+ 2374  git status
+ 2375  git log
+ 2376  git reset --hard
+ 2377  clear
+ 2378  git status
+ 2379  ls auto/auto/
+ 2380  clear
+ 2381  ls
+ 2382  vim auto/config 
+ 2383  lb config --distribution wheezy --architectures amd64 --binary-images netboot --debconf-frontend dialog --chroot-filesystem squashfs --parent-mirror-bootstrap http://mirrors.kernel.org/debian/ --parent-mirror-chroot-security http://mirrors.kernel.org/debian-security/ --parent-mirror-binary http://mirrors.kernel.org/debian/ --parent-mirror-binary-security http://mirrors.kernel.org/debian-security/ --mirror-bootstrap http://mirrors.kernel.org/debian/ --mirror-chroot-security http://mirrors.kernel.org/debian-security/ --mirror-binary http://mirrors.kernel.org/debian/ --mirror-binary-security http://mirrors.kernel.org/debian-security/ --archive-areas "main non-free contrib" --apt-options "--force-yes --yes" --bootappend-live "keyboard-layouts=en"
+ 2384  vim auto/config 
+ 2385  clear
+ 2386  ls
+ 2387  lb build
+ 2388  sudo lb build
+ 2389  ls
+ 2390  lb config
+ 2391  lb build
+ 2392  sudo lb build
+ 2393  sudo lb clean --all
+ 2394  lb config
+ 2395  sudo lb build
+ 2396  ls
+ 2397  history
+```
