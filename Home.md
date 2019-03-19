@@ -65,7 +65,10 @@ user@workstation:~/starlingx/live-build$ sudo lb build
 ```sh
 user@workstation:~/starlingx/live-build$ qemu-img create disk.img +30G
 Formatting 'disk.img', fmt=raw size=32212254720
-user@workstation:~/live-build$ qemu-system-x86_64 -enable-kvm -machine accel=kvm -hda disk.img -boot d -cdrom binary.hybrid.iso -m 4096
+```
+
+```sh
+user@workstation:~/live-build$ qemu-system-x86_64 -enable-kvm -machine accel=kvm -hda disk.img -boot d -cdrom live-image-amd64.hybrid.iso -m 4096
 ```
 
 ```sh
