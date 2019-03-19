@@ -182,3 +182,16 @@ Cloning into 'live-build'...
  2396  ls
  2397  history
 ```
+
+```sh
+ 2403  lb config
+ 2404  sudo lb build
+ 2405  ls
+ 2406  sudo lb clean --all
+ 2407  lb config --distribution wheezy --architectures amd64 --binary-images iso-hybrid --debconf-frontend dialog --chroot-filesystem squashfs --parent-mirror-bootstrap http://mirrors.kernel.org/debian/ --parent-mirror-chroot-security http://mirrors.kernel.org/debian-security/ --parent-mirror-binary http://mirrors.kernel.org/debian/ --parent-mirror-binary-security http://mirrors.kernel.org/debian-security/ --mirror-bootstrap http://mirrors.kernel.org/debian/ --mirror-chroot-security http://mirrors.kernel.org/debian-security/ --mirror-binary http://mirrors.kernel.org/debian/ --mirror-binary-security http://mirrors.kernel.org/debian-security/ --archive-areas "main non-free contrib" --apt-options "--force-yes --yes" --bootappend-live "keyboard-layouts=en"
+ 2408  lb config
+ 2409  sudo lb clean --all
+ 2410  sudo lb build
+ 2411  ls
+ 2412  history
+```
