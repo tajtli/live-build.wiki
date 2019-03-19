@@ -1,3 +1,13 @@
+# Clean
+
+```sh
+$ lb clean
+$ lb clean --cache
+$ lb clean --all
+```
+
+# Questions
+
 What is the difference?
 
 ```sh
