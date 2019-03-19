@@ -1,9 +1,11 @@
 Welcome to the live-build wiki!
 
+# New Repository
+
 ```sh
-user@workstation:~/starlingx$ git clone https://github.com/tajtli/live-build.git                                                                                                              
-Cloning into 'live-build'...
+user@workstation:~/starlingx$ mkdir live-build
 ```
+
 
 ```sh
 user@workstation:~/starlingx$ cd live-build/
@@ -108,4 +110,11 @@ Untracked files:
 	chroot.packages.install
 	chroot.packages.live
 	chroot/
+```
+
+# Live-build Repository
+
+```sh
+user@workstation:~/starlingx$ git clone https://github.com/tajtli/live-build.git                                                                                                              
+Cloning into 'live-build'...
 ```
