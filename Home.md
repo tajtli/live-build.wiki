@@ -79,9 +79,7 @@ user@workstation:~/starlingx/live-build$ tree -L 5 .
 ```
 
 ```sh
-user@workstation:~/starlingx/live-build$ sudo lb clean
-[2019-03-13 21:02:49] lb_clean 
-P: Cleaning chroot
+user@workstation:~/starlingx/live-build$ sudo lb clean --all; sudo lb clean --cache
 ```
 
 ```sh
