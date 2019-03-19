@@ -195,3 +195,7 @@ Cloning into 'live-build'...
  2411  ls
  2412  history
 ```
+
+```sh
+user@workstation:~/starlingx/live-build$ lb config --mode ubuntu --distribution xenial --architectures amd64 --binary-images iso-hybrid --apt-options "--force-yes --yes" --bootappend-live "keyboard-layouts=en"
+```
