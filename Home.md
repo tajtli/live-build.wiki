@@ -197,3 +197,10 @@ Cloning into 'live-build'...
 ```sh
 user@workstation:~/starlingx/live-build$ lb config --mode ubuntu --distribution xenial --architectures amd64 --binary-images iso-hybrid --apt-options "--force-yes --yes" --bootappend-live "keyboard-layouts=en"
 ```
+
+```sh
+user@workstation:~/starlingx/live-build/live-build$ lb config noauto --mode ubuntu --linux-flavours generic-hwe-16.04 --parent-archive-areas "main universe" --parent-mirror-chroot http://arc
+hive.ubuntu.com/ubuntu                                                                                                                                                                        
+user@workstation:~/starlingx/live-build/live-build$ sed -i 's/precise/xenial/g' config/bootstrap                                                                                              
+user@workstation:~/starlingx/live-build/live-build$ sudo lb build                                                                                                                             
+```
