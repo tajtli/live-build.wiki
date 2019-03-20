@@ -57,25 +57,17 @@ lb config noauto \
    --mode ubuntu \
    --distribution xenial \
    --keyring-packages ubuntu-keyring \
-   --memtest "$MEMTEST" \
-   #$SOURCE \
-   --source false #$SOURCE \
+   --memtest "none" \
+   --source false \
    --build-with-chroot false \
-   #${MIRROR:+--parent-mirror-bootstrap $MIRROR} \
    --parent-mirror-bootstrap http://archive.ubuntu.com/ubuntu \
-   #${COMPONENTS:+--parent-archive-areas "$COMPONENTS"} \
-   --parent-archive-areas http://archive.ubuntu.com/ubuntu
+   --parent-archive-areas http://archive.ubuntu.com/ubuntu \
    --apt-source-archives false \
-   #${KERNEL_FLAVOURS:+--linux-flavours "$KERNEL_FLAVOURS"} \
    --linux-flavours "generic" \
    --initsystem none \
-   #--bootloader "$BOOTLOADER" \
    --bootloader "none" \
    --initramfs-compression lzma \
-   #${BOOTAPPEND_LIVE:+--bootappend-live "$BOOTAPPEND_LIVE"} \
-   --bootappend-live "hostname=starlingx username=user" \
-   $OPTS \
-   "$@"
+   --bootappend-live "hostname=starlingx username=user"
 ```
 
 # Clean
