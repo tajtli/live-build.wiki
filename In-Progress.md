@@ -15,6 +15,69 @@ $ lb config noauto \
 /home/user/starlingx/docker-automated-minig-os-builder
 ```
 
+# Not Working
+
+## Ubuntu
+
+```sh
+$ lb config no auto \
+  --clean \
+  --ignore-system-defaults \
+  --mode ubuntu \
+  --archive-areas "main universe restricted multiverse" \
+  --apt-recommends false \
+  --bootappend-live "boot=casper splash quiet --" \
+  --parent-mirror-bootstrap http://archive.ubuntu.com/ubuntu \
+  --parent-mirror-chroot http://archive.ubuntu.com/ubuntu \
+  --parent-mirror-chroot-security http://security.ubuntu.com/ubuntu \
+  --parent-mirror-binary http://archive.ubuntu.com/ubuntu \
+  --parent-mirror-binary-security http://security.ubuntu.com/ubuntu \
+  --mirror-bootstrap http://archive.ubuntu.com/ubuntu \
+  --mirror-chroot http://archive.ubuntu.com/ubuntu \
+  --mirror-chroot-security http://security.ubuntu.com/ubuntu \
+  --mirror-binary http://archive.ubuntu.com/ubuntu \
+  --mirror-binary-security http://security.ubuntu.com/ubuntu \
+  --firmware-chroot false \
+  --firmware-binary false \
+  --linux-flavours "" \
+  --linux-packages linux-kernel-generic \
+  --debian-installer live \
+  --apt-indices false \
+  --backports true \
+  --updates true \
+  --initramfs auto \
+  --zsync false \
+  --binary-images iso-hybrid  \
+  --architecture amd64 \
+  --keyring-packages ubuntu-keyring
+```
+
+```sh
+lb config noauto \
+   --mode ubuntu \
+   --distribution xenial \
+   --keyring-packages ubuntu-keyring \
+   --memtest "$MEMTEST" \
+   #$SOURCE \
+   --source false #$SOURCE \
+   --build-with-chroot false \
+   #${MIRROR:+--parent-mirror-bootstrap $MIRROR} \
+   --parent-mirror-bootstrap http://archive.ubuntu.com/ubuntu \
+   #${COMPONENTS:+--parent-archive-areas "$COMPONENTS"} \
+   --parent-archive-areas http://archive.ubuntu.com/ubuntu
+   --apt-source-archives false \
+   #${KERNEL_FLAVOURS:+--linux-flavours "$KERNEL_FLAVOURS"} \
+   --linux-flavours "generic" \
+   --initsystem none \
+   #--bootloader "$BOOTLOADER" \
+   --bootloader "none" \
+   --initramfs-compression lzma \
+   #${BOOTAPPEND_LIVE:+--bootappend-live "$BOOTAPPEND_LIVE"} \
+   --bootappend-live "hostname=starlingx username=user" \
+   $OPTS \
+   "$@"
+```
+
 # Clean
 
 ```sh
