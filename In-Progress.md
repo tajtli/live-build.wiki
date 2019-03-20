@@ -51,7 +51,10 @@ $ lb clean --all
 ```
 
 ```sh
-$ lb config no auto --clean --ignore-system-defaults --mode ubuntu --archive-areas "main universe restricted multiverse" --apt-recommends false --bootappend-live "boot=casper splash quiet --" --parent-mirror-bootstrap http://archive.ubuntu.com/ubuntu --parent-mirror-chroot http://archive.ubuntu.com/ubuntu --parent-mirror-chroot-security http://security.ubuntu.com/ubuntu --parent-mirror-binary http://archive.ubuntu.com/ubuntu --parent-mirror-binary-security http://security.ubuntu.com/ubuntu --mirror-bootstrap http://archive.ubuntu.com/ubuntu --mirror-chroot http://archive.ubuntu.com/ubuntu --mirror-chroot-security http://security.ubuntu.com/ubuntu --mirror-binary http://archive.ubuntu.com/ubuntu --mirror-binary-security http://security.ubuntu.com/ubuntu --firmware-chroot false --firmware-binary false --linux-flavours generic --debian-installer live --apt-indices false --backports true --updates true --initramfs auto --zsync false --binary-images iso-hybrid  --architecture amd64 --linux-flavours amd64
+user@workstation:~/starlingx/lb/lb/t$ lb config no auto --clean --ignore-system-defaults --mode ubuntu --archive-areas "main universe restricted multiverse" --linux-packages linux-image-generic --apt-recommends false --bootappend-live "boot=casper splash quiet --" --parent-mirror-bootstrap http://archive.ubuntu.com/ubuntu --parent-mirror-chroot http://archive.ubuntu.com/ubuntu --parent-mirror-chroot-security http://security.ubuntu.com/ubuntu --parent-mirror-binary http://archive.ubuntu.com/ubuntu --parent-mirror-binary-security http://security.ubuntu.com/ubuntu --mirror-bootstrap http://archive.ubuntu.com/ubuntu --mirror-chroot http://archive.ubuntu.com/ubuntu --mirror-chroot-security http://security.ubuntu.com/ubuntu --mirror-binary http://archive.ubuntu.com/ubuntu --mirror-binary-security http://security.ubuntu.com/ubuntu --firmware-chroot false --firmware-binary false --linux-flavours generic --debian-installer live --apt-indices false --backports true --updates true --initramfs auto --zsync false --binary-images iso-hybrid  --architecture amd64 --linux-flavours amd64 --keyring-packages ubuntu-keyring
+[2019-03-19 23:46:17] lb config no auto --clean --ignore-system-defaults --mode ubuntu --archive-areas main universe restricted multiverse --linux-packages linux-image-generic --apt-recommends false --bootappend-live boot=casper splash quiet -- --parent-mirror-bootstrap http://archive.ubuntu.com/ubuntu --parent-mirror-chroot http://archive.ubuntu.com/ubuntu --parent-mirror-chroot-security http://security.ubuntu.com/ubuntu --parent-mirror-binary http://archive.ubuntu.com/ubuntu --parent-mirror-binary-security http://security.ubuntu.com/ubuntu --mirror-bootstrap http://archive.ubuntu.com/ubuntu --mirror-chroot http://archive.ubuntu.com/ubuntu --mirror-chroot-security http://security.ubuntu.com/ubuntu --mirror-binary http://archive.ubuntu.com/ubuntu --mirror-binary-security http://security.ubuntu.com/ubuntu --firmware-chroot false --firmware-binary false --linux-flavours generic --debian-installer live --apt-indices false --backports true --updates true --initramfs auto --zsync false --binary-images iso-hybrid --architecture amd64 --linux-flavours amd64 --keyring-packages ubuntu-keyring
+P: Creating config tree for a ubuntu/stretch/amd64 system
+P: Symlinking hooks...
 ```
 
 ```sh
@@ -64,10 +67,12 @@ config/bootstrap:# (Default: stretch)
 config/bootstrap:LB_PARENT_DISTRIBUTION="stretch"
 config/bootstrap:# (Default: stretch)
 config/bootstrap:LB_PARENT_DEBIAN_INSTALLER_DISTRIBUTION="stretch"
-user@workstation:~/starlingx/lb/lb/t$ sed -i 's/stretch/xenial/g' config/bootstrap                                                                                                            
-user@workstation:~/starlingx/lb/lb/t$ vim config/build 
-user@workstation:~/starlingx/lb/lb/t$ vim config/build 
-user@workstation:~/starlingx/lb/lb/t$ vim config/binary 
+```
+
+```sh
+user@workstation:~/starlingx/lb/lb/t$ sed -i 's/stretch/xenial/g' config/bootstrap
+user@workstation:~/starlingx/lb/lb/t$ sed -i 's/stretch/xenial/g' config/build
+user@workstation:~/starlingx/lb/lb/t$ sed -i 's/stretch/xenial/g' config/binary
 ```
 
 # Questions
