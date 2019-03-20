@@ -15,6 +15,28 @@ $ lb config noauto \
 /home/user/starlingx/docker-automated-minig-os-builder
 ```
 
+## Ubuntu
+
+```sh
+lb config noauto \
+   --mode ubuntu \
+   --architecture i386\
+   --binary-images iso-hybrid \
+   --binary-filesystem fat16 \
+   --bootstrap debootstrap \
+   --parent-mirror-bootstrap http://us.archive.ubuntu.com/ubuntu/ \
+   --parent-mirror-binary http://us.archive.ubuntu.com/ubuntu/ \
+   --parent-mirror-binary-security http://us.archive.ubuntu.com/ubuntu/ \
+   --mirror-bootstrap http://us.archive.ubuntu.com/ubuntu/ \
+   --archive-areas "main universe multiverse" \
+   --parent-archive-areas "main universe multiverse" \
+   --parent-distribution precise --distribution precise \
+   --mirror-binary http://us.archive.ubuntu.com/ubuntu/ \
+   --apt-options "--yes --force-yes --option APT::Install-Recommends=true" \
+   --initramfs-compression gzip \
+   --linux-flavours "generic"
+```
+
 # Not Working
 
 ## Ubuntu
