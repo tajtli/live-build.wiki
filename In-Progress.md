@@ -1,3 +1,20 @@
+# Working
+
+## Debian
+
+```sh
+$ lb config noauto \
+  --architectures amd64 \
+  --binary-images iso-hybrid \
+  --archive-areas "main contrib non-free" \
+  --bootappend-live "boot=live persistence components hostname=bakerst username=holmes sudo"\
+  "${@}"
+```
+
+```sh
+/home/user/starlingx/docker-automated-minig-os-builder
+```
+
 # Clean
 
 ```sh
