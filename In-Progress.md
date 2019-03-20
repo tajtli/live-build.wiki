@@ -1,5 +1,13 @@
 # Working
 
+```sh
+user@workstation:~/starlingx$ sudo apt-get install live-build
+
+```sh
+user@workstation:~/starlingx$ lb -v
+3.0~a57-1
+```
+
 ## Debian
 
 ```sh
