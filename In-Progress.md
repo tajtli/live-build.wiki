@@ -7,7 +7,7 @@ $ lb config noauto \
   --architectures amd64 \
   --binary-images iso-hybrid \
   --archive-areas "main contrib non-free" \
-  --bootappend-live "boot=live persistence components hostname=bakerst username=holmes sudo"\
+  --bootappend-live "boot=live persistence components hostname=starlingx username=user sudo"\
   "${@}"
 ```
 
