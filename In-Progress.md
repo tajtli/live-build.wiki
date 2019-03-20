@@ -1,7 +1,8 @@
 # Working
 
 ```sh
-user@workstation:~/starlingx$ sudo apt-get install live-build
+user@workstation:~/starlingx$ sudo apt-get install live-build livecd-rootfs partimage qemu-user-static
+```
 
 ```sh
 user@workstation:~/starlingx$ lb -v
