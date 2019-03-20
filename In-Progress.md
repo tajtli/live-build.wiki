@@ -26,6 +26,8 @@ $ lb config noauto \
 
 ## Ubuntu
 
+- [Ubuntu 16.04: Create customized LiveDVD](https://www.hiroom2.com/2016/06/10/ubuntu-16-04-create-customized-livedvd/)
+
 ```sh
 lb config noauto \
    --mode ubuntu \
