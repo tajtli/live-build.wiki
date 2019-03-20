@@ -1,7 +1,7 @@
 # Working
 
 ```sh
-user@workstation:~/starlingx$ sudo apt-get install live-build livecd-rootfs partimage qemu-user-static
+user@workstation:~/starlingx$ sudo apt-get install live-build livecd-rootfs partimage qemu-user-static systemd-container xorriso
 ```
 
 ```sh
