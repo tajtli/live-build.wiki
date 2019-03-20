@@ -20,7 +20,7 @@ $ lb config noauto \
 ## Ubuntu
 
 ```sh
-$ lb config no auto \
+$ lb config noauto \
   --clean \
   --ignore-system-defaults \
   --mode ubuntu \
